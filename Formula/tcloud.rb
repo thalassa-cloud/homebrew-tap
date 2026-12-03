@@ -4,12 +4,12 @@
 class Tcloud < Formula
     desc "Thalassa Cloud CLI"
     homepage "https://github.com/thalassa-cloud/tcloud"
-    version "0.23.0"
+    version "0.24.0"
   
     on_macos do
       if Hardware::CPU.arm?
-        url "https://github.com/thalassa-cloud/cli/releases/download/v0.23.0/tcloud_0.23.0_darwin_arm64.tar.gz", :using => CurlDownloadStrategy
-        sha256 "6e8ab8af5312a351289552a655680de1a7705b24fe9aa1aee60b1da683d957ed"
+        url "https://github.com/thalassa-cloud/cli/releases/download/v0.24.0/tcloud_0.24.0_darwin_arm64.tar.gz", :using => CurlDownloadStrategy
+        sha256 "c1f08dcbcd6b08caeec44aab95a4aaa5f47d9ea5cface31ad0dddaf994c4670e"
   
         def install
           bin.install "tcloud"
@@ -19,8 +19,8 @@ class Tcloud < Formula
         end
       end
       if Hardware::CPU.intel?
-        url "https://github.com/thalassa-cloud/cli/releases/download/v0.23.0/tcloud_0.23.0_darwin_amd64.tar.gz", :using => CurlDownloadStrategy
-        sha256 "9859e1ae71b31a938e0648472c2dc4356a13846b7d9aee7046968796e9b197d6"
+        url "https://github.com/thalassa-cloud/cli/releases/download/v0.24.0/tcloud_0.24.0_darwin_amd64.tar.gz", :using => CurlDownloadStrategy
+        sha256 "b47d8cb38d6922f42e79cc791f135779ff4950fbdacc51e545185f48100b8408"
   
         def install
           bin.install "tcloud"
@@ -33,8 +33,8 @@ class Tcloud < Formula
   
     on_linux do
       if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-        url "https://github.com/thalassa-cloud/cli/releases/download/v0.23.0/tcloud_0.23.0_linux_arm64.tar.gz", :using => CurlDownloadStrategy
-        sha256 "24c36b8604c433883893603783a7a14d99317021f85cea19f3f649fc8a293338"
+        url "https://github.com/thalassa-cloud/cli/releases/download/v0.24.0/tcloud_0.24.0_linux_arm64.tar.gz", :using => CurlDownloadStrategy
+        sha256 "0a14ca550be2011739fa4d995ec348cbcd1c7b5aa9bb6d6e6ea29d38787b50ae"
   
         def install
             bin.install "tcloud"
@@ -44,8 +44,8 @@ class Tcloud < Formula
         end
       end
       if Hardware::CPU.intel?
-        url "https://github.com/thalassa-cloud/cli/releases/download/v0.23.0/tcloud_0.23.0_linux_amd64.tar.gz", :using => CurlDownloadStrategy
-        sha256 "ba76d7133307c4277a00682b08a485e1f53d69e9218f7c31564e17afaca5c4dd"
+        url "https://github.com/thalassa-cloud/cli/releases/download/v0.24.0/tcloud_0.24.0_linux_amd64.tar.gz", :using => CurlDownloadStrategy
+        sha256 "62cda01b9819fb12721f9ebb8abb1492c2fe952222af45ccb58e1d9b7d7e47d4"
   
         def install
           bin.install "tcloud"
